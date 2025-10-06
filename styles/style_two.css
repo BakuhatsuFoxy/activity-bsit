@@ -1,0 +1,194 @@
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('../images/background_two.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #eaeaea;
+    text-align: center;
+}
+
+
+#main-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1b1b1b;
+    padding: 15px;
+    gap: 10px;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+#site-title {
+    font-size: 1.5rem;
+    margin: 0;
+    color: #f8d94a;
+    font-weight: 600;
+}
+
+
+.character-select {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    border-spacing: 20px;
+    table-layout: fixed;
+}
+
+
+.table-title, 
+.table-footer {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #f8d94a;
+    background: #1a1a1a;
+    padding: 8px 0;
+    border-radius: 6px;
+}
+
+.table-footer {
+    font-size: 0.9rem;
+    color: #bbb;
+    background: transparent;
+}
+
+.character-slot {
+    width: 220px;
+    height: auto;
+    background: #202020;
+    border-radius: 8px;
+    padding: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.character-slot:hover {
+    transform: scale(1.05);
+}
+
+
+.character-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.character-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 8px;
+    border: 1.5px solid #aaa;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.character-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+
+
+.character-image.medium {
+    width: 150px;
+    height: 150px;
+}
+
+
+.character-image.large {
+    width: 190px;
+    height: 190px;
+}
+
+
+.goldship:hover .character-image {
+    border-color: #a48bff;
+}
+
+.fenomeno:hover .character-image {
+    border-color: #4db6ff;
+}
+
+.nakayama:hover .character-image {
+    border-color: #ff8f40;
+}
+
+.orfevre:hover .character-image {
+    border-color: #ffcb05;
+}
+
+.dreamjourney:hover .character-image {
+    border-color: #00d48a;
+}
+
+
+.staygold:hover .character-image {
+    border-color: #f8d94a;
+}
+
+
+.almondeye:hover .character-image {
+    border-color: #c88cff;
+    box-shadow: 0 0 8px #c88cff66;
+}
+
+.kitasanblack:hover .character-image {
+    border-color: #58aaff;
+    box-shadow: 0 0 8px #58aaff66;
+}
+
+.oguricap:hover .character-image {
+    border-color: #e0e0e0;
+    box-shadow: 0 0 8px #e0e0e066;
+}
+
+.rudolf:hover .character-image {
+    border-color: #ff7070;
+    box-shadow: 0 0 8px #ff707066;
+}
+
+
+tr {
+    vertical-align: top;
+}
+
+
+@media (max-width: 768px) {
+    .character-select {
+        border-spacing: 6px;
+    }
+
+    .character-slot {
+        width: 180px;
+    }
+
+    .character-image {
+        width: 90px;
+        height: 90px;
+    }
+
+    .character-image.medium {
+        width: 140px;
+        height: 110px;
+    }
+
+    .character-image.large {
+        width: 180px;
+        height: 130px;
+    }
+
+    .table-title {
+        font-size: 1rem;
+    }
+}
